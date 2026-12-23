@@ -1,12 +1,13 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="Aliaa Gamal: design, backend, AI, cloud, DevOps, SRE" /></p>
+<p align="center"><img src="assets/hero-v2.svg" width="100%" alt="Aliaa Gamal: design, backend, AI, cloud, DevOps, SRE" /></p>
 
 <p align="center">
-<a href="https://aliaa-portfolio-drab.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1B1740?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/aliaa-gamall"><img src="https://img.shields.io/badge/LinkedIn-1B1740?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:alliaagamall@gmail.com"><img src="https://img.shields.io/badge/Gmail-1B1740?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<a href="https://kaggle.com/aliaagamal"><img src="https://img.shields.io/badge/Kaggle-1B1740?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-<a href="https://medium.com/@aliaagamal"><img src="https://img.shields.io/badge/Medium-1B1740?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+<a href="https://aliaa-portfolio-drab.vercel.app/"><img src="assets/btn-portfolio.svg" width="72" alt="portfolio" /></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/aliaa-gamall"><img src="assets/btn-linkedin.svg" width="72" alt="linkedin" /></a>&nbsp;&nbsp;
+<a href="mailto:alliaagamall@gmail.com"><img src="assets/btn-gmail.svg" width="72" alt="gmail" /></a>&nbsp;&nbsp;
+<a href="https://kaggle.com/aliaagamal"><img src="assets/btn-kaggle.svg" width="72" alt="kaggle" /></a>&nbsp;&nbsp;
+<a href="https://medium.com/@aliaagamal"><img src="assets/btn-medium.svg" width="72" alt="medium" /></a>
 </p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=aliaagamall&label=Profile%20Views&color=A58BFF&style=for-the-badge" alt="Profile views" /></p>
 
 <p align="center"><b>Software engineer who connects the whole system, from the first diagram to the 3 a.m. alert.</b></p>
 
