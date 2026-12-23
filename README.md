@@ -8,9 +8,9 @@
 <a href="https://medium.com/@aliaagamal"><img src="assets/btn-medium.svg" width="72" alt="medium" /></a>
 </p>
 <p align="center">
-<img src="https://img.shields.io/github/followers/aliaagamall?label=Followers&style=for-the-badge&color=A58BFF&labelColor=1B1740&logo=github" alt="Followers" />
-<img src="https://img.shields.io/github/stars/aliaagamall?label=Stars&style=for-the-badge&color=FF8DA7&labelColor=1B1740&logo=github" alt="Stars" />
-<img src="https://komarev.com/ghpvc/?username=aliaagamall&label=Profile%20Views&color=6FE3B2&style=for-the-badge" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/aliaagamall?label=Followers&style=for-the-badge&color=8B72E0&labelColor=1B1740&logo=github" alt="Followers" />
+<img src="https://img.shields.io/github/stars/aliaagamall?label=Stars&style=for-the-badge&color=D9688A&labelColor=1B1740&logo=github" alt="Stars" />
+<img src="https://komarev.com/ghpvc/?username=aliaagamall&label=Profile%20Views&color=3FB58C&style=for-the-badge" alt="Profile views" />
 </p>
 
 <p align="center"><b>Software engineer who connects the whole system, from the first diagram to the 3 a.m. alert.</b></p>
@@ -157,14 +157,11 @@ Observable Node.js microservices. [Code](https://github.com/aliaagamall/pulsetra
 </details>
 
 <p align="center">
-<img height="165" src="https://streak-stats.demolab.com?user=aliaagamall&background=1B1740&border=A58BFF&stroke=3B2A75&ring=FF8DA7&fire=FFD84D&currStreakNum=FFFFFF&currStreakLabel=FF8DA7&sideNums=FFFFFF&sideLabels=A58BFF&dates=C9C6E8&border_radius=18" alt="GitHub streak" />
+<img height="165" src="https://streak-stats.demolab.com?user=aliaagamall&background=1B1740&border=8B72E0&stroke=3B2A75&ring=D9688A&fire=D9A63F&currStreakNum=FFFFFF&currStreakLabel=D9688A&sideNums=FFFFFF&sideLabels=8B72E0&dates=C9C6E8&border_radius=18" alt="GitHub streak" />
 </p>
 
 <p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aliaagamall/aliaagamall/output/github-contribution-grid-snake-dark.svg" />
 <img src="https://raw.githubusercontent.com/aliaagamall/aliaagamall/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake" />
-</picture>
 </p>
 
 <p align="center"><i>Got an idea, a role, or just want to talk systems? My inbox is open.</i></p>
