@@ -7,7 +7,11 @@
 <a href="https://kaggle.com/aliaagamal"><img src="assets/btn-kaggle.svg" width="72" alt="kaggle" /></a>&nbsp;&nbsp;
 <a href="https://medium.com/@aliaagamal"><img src="assets/btn-medium.svg" width="72" alt="medium" /></a>
 </p>
-<p align="center"><img src="https://komarev.com/ghpvc/?username=aliaagamall&label=Profile%20Views&color=A58BFF&style=for-the-badge" alt="Profile views" /></p>
+<p align="center">
+<img src="https://img.shields.io/github/followers/aliaagamall?label=Followers&style=for-the-badge&color=A58BFF&labelColor=1B1740&logo=github" alt="Followers" />
+<img src="https://img.shields.io/github/stars/aliaagamall?label=Stars&style=for-the-badge&color=FF8DA7&labelColor=1B1740&logo=github" alt="Stars" />
+<img src="https://komarev.com/ghpvc/?username=aliaagamall&label=Profile%20Views&color=6FE3B2&style=for-the-badge" alt="Profile views" />
+</p>
 
 <p align="center"><b>Software engineer who connects the whole system, from the first diagram to the 3 a.m. alert.</b></p>
 
@@ -151,6 +155,10 @@ Observable Node.js microservices. [Code](https://github.com/aliaagamall/pulsetra
 
 
 </details>
+
+<p align="center">
+<img height="165" src="https://streak-stats.demolab.com?user=aliaagamall&background=1B1740&border=A58BFF&stroke=3B2A75&ring=FF8DA7&fire=FFD84D&currStreakNum=FFFFFF&currStreakLabel=FF8DA7&sideNums=FFFFFF&sideLabels=A58BFF&dates=C9C6E8&border_radius=18" alt="GitHub streak" />
+</p>
 
 <p align="center">
 <picture>
