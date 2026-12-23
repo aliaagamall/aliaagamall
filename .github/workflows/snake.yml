@@ -2,11 +2,10 @@ name: Generate Snake Animation
 
 on:
   schedule:
-    - cron: "0 0 * * *"   # runs once a day
+    - cron: "0 0 * * *"
   workflow_dispatch: {}
   push:
-    branches:
-      - main
+    branches: [main]
 
 concurrency:
   group: snake
@@ -24,8 +23,20 @@ jobs:
         with:
           github_user_name: aliaagamall
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=1b1740&color_dots=#e3e6fb,#d4c9ff,#a58bff,#7b5cf0,#1b1740
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=ff6b8b
+            dist/github-contribution-grid-snake.svg?color_snake=#e57a9b&color_dots=#2d2766,#4b3f8f,#6c58bd,#8b72e0,#3fb58c
+
+      - name: Add background card
+        run: |
+          sudo chown -R "$USER" dist
+          python3 - <<'PY'
+          import re
+          p = "dist/github-contribution-grid-snake.svg"
+          s = open(p).read()
+          tag = re.search(r"<svg[^>]*>", s).group(0)
+          x, y, w, h = map(float, re.search(r'viewBox="([^"]+)"', tag).group(1).split())
+          card = f'<rect x="{x+1}" y="{y+1}" width="{w-2}" height="{h-2}" rx="16" fill="#1b1740" stroke="#4b3f8f" stroke-width="2"/>'
+          open(p, "w").write(s.replace(tag, tag + card, 1))
+          PY
 
       - name: Push snake output to output branch
         uses: crazy-max/ghaction-github-pages@v4
