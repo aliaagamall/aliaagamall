@@ -1,188 +1,110 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Aliaa Gamal, computer scientist focused on cloud and DevOps. A request travels through CloudFront and WAF into private application and data layers." />
-</p>
+<p align="center"><img src="assets/hero.svg" width="100%" alt="Aliaa Gamal: design, backend, AI, cloud, DevOps, SRE" /></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&pause=700&color=FF6B8B&center=true&vCenter=true&width=750&lines=Designing+Secure+Cloud+Architectures;Building+Scalable+Backend+Systems;Automating+Infrastructure+with+Terraform+%26+CI%2FCD;From+Application+Code+to+Production+Infrastructure" alt="Designing secure cloud architectures, building scalable backends, automating infrastructure" />
+<a href="https://aliaa-portfolio-drab.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1B1740?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/aliaa-gamall"><img src="https://img.shields.io/badge/LinkedIn-1B1740?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:alliaagamall@gmail.com"><img src="https://img.shields.io/badge/Gmail-1B1740?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://kaggle.com/aliaagamal"><img src="https://img.shields.io/badge/Kaggle-1B1740?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+<a href="https://medium.com/@aliaagamal"><img src="https://img.shields.io/badge/Medium-1B1740?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
 </p>
 
-<p align="center">
-  <a href="https://aliaa-portfolio-drab.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF6B8B?style=for-the-badge&logo=vercel&logoColor=1B1740" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/aliaa-gamall"><img src="https://img.shields.io/badge/LinkedIn-1B1740?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:alliaagamall@gmail.com"><img src="https://img.shields.io/badge/Gmail-1B1740?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://kaggle.com/aliaagamal"><img src="https://img.shields.io/badge/Kaggle-1B1740?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-  <a href="https://medium.com/@aliaagamal"><img src="https://img.shields.io/badge/Medium-1B1740?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-</p>
+<p align="center"><b>Software engineer who connects the whole system, from the first diagram to the 3 a.m. alert.</b></p>
 
-I bridge software engineering and cloud infrastructure to build reliable, scalable systems: infrastructure and networking, backend services, automation, and deployment. I graduated in Computer Science from Zagazig University in 2026 (GPA 3.7/4.0, with honors).
+## 🧰 Skills
 
-I like to own the whole path, so most of my projects start at the application code and end at the infrastructure it runs on. I work in small tested increments, secure every layer, automate delivery, add observability, and document decisions so the work is easy to review and hand over.
+### 📐 Design
+<p><img src="assets/t-design.svg" height="56" alt="design skills" /></p>
 
-<p align="center">
-  <img src="assets/code-to-prod.svg" width="100%" alt="Pipeline from code to production: code, package, pipeline, infrastructure, orchestrate, observe, with the tools I use at each stage." />
-</p>
+### 💻 Languages
+<p><img src="https://skillicons.dev/icons?i=python,js,java,bash" height="56" alt="python,js,java,bash" /></p>
 
-<br/>
+### ⚙️ Backend
+<p><img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express" height="56" alt="fastapi,flask,nodejs,express" /><br/><br/><img src="assets/t-backend.svg" height="56" alt="backend skills" /></p>
 
-## Featured work
+### 🗄️ Databases
+<p><img src="https://skillicons.dev/icons?i=postgres,mysql,redis" height="56" alt="postgres,mysql,redis" /></p>
 
-### RetailEdge
+### 🤖 AI
+<p><img src="assets/t-ai.svg" height="56" alt="ai skills" /></p>
 
-My NTI Cloud Operations graduation project: a multi-tier web application infrastructure designed around scalability, reliability, security, and repeatable deployments. The application and data layers are private behind CloudFront and WAF. Access follows least-privilege IAM (Secrets Manager, VPC endpoints, Systems Manager), infrastructure is defined in Terraform modules, and the app ships as Docker images through GitHub Actions with scripted validation.
+### 🧠 ML and data
+<p><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" height="56" alt="pytorch,tensorflow,sklearn" /></p>
 
-<p align="center">
-  <img src="assets/retailedge.svg" width="100%" alt="RetailEdge architecture: user to CloudFront and WAF, then S3 for the frontend and an internal ALB for the API, into a private EC2 Auto Scaling tier and RDS MySQL plus Redis, all defined with Terraform." />
-</p>
+### ☁️ Cloud
+<p><img src="https://skillicons.dev/icons?i=aws,azure" height="56" alt="aws,azure" /></p>
+
+### 🔁 DevOps and IaC
+<p><img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,githubactions,gitlab,jenkins,git" height="56" alt="docker,kubernetes,terraform,ansible,githubactions,gitlab,jenkins,git" /></p>
+
+### 🚨 SRE
+<p><img src="assets/t-sre.svg" height="56" alt="sre skills" /></p>
+
+### 📈 Observability and GitOps
+<p><img src="https://skillicons.dev/icons?i=prometheus,grafana" height="56" alt="prometheus,grafana" /><br/><br/><img src="assets/t-obs.svg" height="56" alt="obs skills" /></p>
+
+### 🐧 Systems and networking
+<p><img src="https://skillicons.dev/icons?i=linux,ubuntu,redhat,windows,nginx" height="56" alt="linux,ubuntu,redhat,windows,nginx" /></p>
+
+## 🚨 How I think about reliability
+
+<p align="center"><img src="assets/sre-loop.svg" width="100%" alt="SRE loop" /></p>
+
+**CloudNova SRE operating model** (in progress): a shop API on Kubernetes with fault injection, checkout SLOs of 99.9% availability and 99% under 300 ms, plus monitoring, on-call and GitOps being built around it. [Repo](https://github.com/aliaagamall/site-reliability-engineering)
+
+## 🚀 Projects
+
+### 🛡️ RetailEdge
+<p align="center"><img src="assets/retailedge.svg" width="100%" alt="RetailEdge AWS architecture" /></p>
+
+Secure three-tier AWS, all in Terraform. [Infra](https://github.com/aliaagamall/retail-edge-aws) · [App](https://github.com/aliaagamall/retailedge-app/tree/feat/retailedge-aws-integration)
+
+### ⚖️ Legal RAG API
+<p align="center"><img src="assets/verdict-ai.svg" width="100%" alt="Legal assistant pipeline" /></p>
+
+Arabic legal answers with citations. MRR 0.859 → 0.989. [Code](https://github.com/aliaagamall/legal-rag-api)
+
+### 📊 Life Expectancy API
+FastAPI model serving on Azure, with metrics and dashboards. [Code](https://github.com/aliaagamall/life-expectancy-api)
+
+### 💓 PulseTrace (in progress)
+<p align="center"><img src="assets/pulsetrace.svg" width="100%" alt="PulseTrace architecture" /></p>
+
+Observable Node.js microservices. [Code](https://github.com/aliaagamall/pulsetrace)
 
 <details>
-<summary>Same diagram as editable Mermaid</summary>
+<summary><b>More projects and study repos</b></summary>
+<br/>
 
-```mermaid
-flowchart LR
-    U([User]) --> E["CloudFront + WAF"]
-    E --> S["S3 frontend"]
-    E --> L["Internal ALB"]
-    L --> A["Private app tier"]
-    A --> D1[("RDS MySQL")]
-    A --> D2[("Redis")]
-    T["Terraform"] -. "provisions" .-> E
-    T -.-> A
-    T -.-> D1
-```
+| Project | What’s inside |
+| --- | --- |
+| [Agentic AI Playbook](https://github.com/aliaagamall/agentic-ai-playbook) | Notes and labs: reflection, tool use, planning, multi-agent work, evals |
+| [Application Deployment Patterns](https://github.com/aliaagamall/application-deployment-patterns) | Different ways to deploy and automate an app, one phase at a time |
+| [AWS Cloud Projects](https://github.com/aliaagamall/cloud-projects) | Course projects I actually build on AWS instead of just watching |
+| [Site Reliability Engineering](https://github.com/aliaagamall/site-reliability-engineering) | SLOs, observability, incidents and GitOps, with labs |
+| [Phishing Website Detection](https://www.kaggle.com/code/aliaagamal/phishing-websites) | Feature selection and evolutionary tuning, 96.2% test accuracy |
+| [AI Financial Chatbot](https://github.com/aliaagamall/ALCHATBOT_FINANCE) | Natural-language answers from financial data using RAG |
+| [Bank Customer Churn](https://github.com/aliaagamall/data_science_projects/blob/master/bank_customer_churn_prediction) | ML model, Streamlit app and Power BI dashboard |
+| [MediPredict](https://github.com/aliaagamall/data_science_projects/tree/master/MediPredict) | Ordinal classification with SMOTE and Flask |
+| [Student Performance Analysis](https://www.kaggle.com/code/aliaagamal/student-performance-behavior-analysis) | Exploratory and statistical analysis |
+| [Email Classification](https://www.kaggle.com/code/aliaagamal/email-classification) | NLP classifier for abusive email text |
+| [DAMA Framework Notes](https://github.com/aliaagamall/DAMA-Framework-Study) | Data management study notes |
+| [Distributed Systems Research](https://docs.google.com/document/d/1DzpsZYGCqlCW_qIQgCOPHbceJzTQaZXg/edit?usp=drivesdk&ouid=106368767340190355862&rtpof=true&sd=true) | Replication protocols compared with a SimPy simulation |
+| [Software Testing Report](https://drive.google.com/file/d/1KncfHyRIVb04JdmHhv6Ej6lNhTCK08Pe/view?usp=drivesdk) | Test design and coverage with TestNG and JaCoCo |
 
 </details>
 
-**Stack:** AWS, Terraform, Docker, GitHub Actions, MySQL (RDS), Redis
-**Code:** [Infrastructure](https://github.com/aliaagamall/retail-edge-aws) | [Application](https://github.com/aliaagamall/retailedge-app/tree/feat/retailedge-aws-integration)
+## 🎓 Background
 
-### Verdict AI
-
-A legal assistant for Egyptian criminal law, built as my CS graduation project. It answers questions and analyses cases with retrieval-augmented generation, using a fine-tuned multilingual embedding model, and exposes everything through a FastAPI API.
-
-<p align="center">
-  <img src="assets/verdict-ai.svg" width="100%" alt="Verdict AI pipeline: question, fine-tuned embeddings, retrieval with LlamaIndex and Pinecone, answer, FastAPI." />
-</p>
-
-**Stack:** FastAPI, RAG, LlamaIndex, Pinecone, Docker
-
-### PulseTrace (in progress)
-
-A local-first microservices platform that simulates an e-commerce order flow across three Node.js services (API Gateway, Order and Payment), with a PostgreSQL database per service, SQL migrations, and Docker Compose with health checks and startup ordering. It has structured JSON logging (Pino) with request ID correlation across services, Prometheus metrics (request rate, latency histograms, error rate, business counters) in a provisioned Grafana dashboard, and automated tests across unit/API, end-to-end, integration, logging, and metrics layers, including tests that verify the observability layer itself. Next: centralized logging (Fluent Bit and Loki), distributed tracing (OpenTelemetry and Jaeger), alerting (Alertmanager), and Kubernetes.
-
-<p align="center">
-  <img src="assets/pulsetrace.svg" width="100%" alt="PulseTrace: a gateway and two services with their own databases emit logs and metrics. Prometheus and Grafana are implemented; Loki, Jaeger and Alertmanager are planned." />
-</p>
-
-**Stack:** Node.js, Express, PostgreSQL, Docker Compose, Pino, Prometheus, Grafana
-**Code:** [GitHub](https://github.com/aliaagamall/pulsetrace)
-
-<br/>
+- **B.Sc. in Computer Science**, Zagazig University (2022–2026), GPA 3.7/4.0, honors
+- **Cloud Services Management and Operation**, NTI (Jun–Sep 2026), score 95%
+- **AI & Data Science Track**, DEPI (Nov 2024 – Apr 2025)
+- **Machine Learning Program**, ITI (Sep 2024)
+- [**Huawei ICT Competition 2025–2026, Cloud Track**](https://drive.google.com/file/d/1LJmSHjE_N4sUQ6BZV01MMa9bolD8EKrP/view?usp=drivesdk): represented Egypt in the Regional Phase
+- [**Top 10 Finalist, DevFest Mansoura Hackathon**](https://drive.google.com/file/d/1qqIlc4yHGBIejg0-iQGVsKmuDpAbaDjU/view?usp=drivesdk) (Dec 2024)
+- **GDG Lead:** helped students learn technical topics
 
 <details>
-<summary><b>More projects</b> (cloud, reliability, distributed systems, data science)</summary>
-
-<br/>
-
-| Project | What it is | Stack | Link |
-| --- | --- | --- | --- |
-| AWS Cloud Projects (in progress) | Hands-on AWS projects I rebuild while studying the Packt AWS Cloud Projects course on Coursera, each one designed, provisioned with IaC, tested, and documented | AWS, Terraform, CloudFormation | [GitHub](https://github.com/aliaagamall/cloud-projects) |
-| Site Reliability Engineering (in progress) | Course notes, hands-on labs, diagrams, and examples on SLIs and SLOs, error budgets, observability, incidents, toil, and GitOps recovery | SRE, Observability | [GitHub](https://github.com/aliaagamall/site-reliability-engineering) |
-| Test design for a sailing-rules method | Equivalence partitioning, statement coverage (JaCoCo), combinational testing, and random testing on a Java method | Java, TestNG, JaCoCo | [Report](https://drive.google.com/file/d/1KncfHyRIVb04JdmHhv6Ej6lNhTCK08Pe/view?usp=drivesdk) |
-| Distributed Systems Research | Comparison of replication protocols (Primary-Backup, Chain Replication, CRAQ) with a SimPy simulation | Python, SimPy | [Document](https://docs.google.com/document/d/1DzpsZYGCqlCW_qIQgCOPHbceJzTQaZXg/edit?usp=drivesdk&ouid=106368767340190355862&rtpof=true&sd=true) |
-| AI Financial Chatbot | RAG and generative AI app that turns financial data into natural-language answers | RAG, Generative AI | [GitHub](https://github.com/aliaagamall/ALCHATBOT_FINANCE) |
-| Bank Customer Churn Prediction | ML model with an interactive Streamlit app and a Power BI dashboard | Scikit-learn, Streamlit, Power BI | [GitHub](https://github.com/aliaagamall/data_science_projects/blob/master/bank_customer_churn_prediction) |
-| MediPredict | Ordinal classification app with SMOTE-based preprocessing and Flask deployment | Scikit-learn, Flask | [GitHub](https://github.com/aliaagamall/data_science_projects/tree/master/MediPredict) |
-| Life Expectancy Prediction | Data preprocessing, model training, and Flask-based deployment | Flask, Scikit-learn | [GitHub](https://github.com/aliaagamall/data_science_projects/tree/13de533e67768e755f621fad10efaad2ef5340e9/life-expectancy) |
-| Student Performance & Behavior Analysis | Exploratory and statistical analysis of student outcomes | Pandas, EDA | [Kaggle](https://www.kaggle.com/code/aliaagamal/student-performance-behavior-analysis) |
-| Email Classification | NLP classifier for abusive and non-abusive email text | NLP, Scikit-learn | [Kaggle](https://www.kaggle.com/code/aliaagamal/email-classification) |
-
-</details>
-
-<br/>
-
-## Toolbox
-
-**Cloud and infrastructure**
-
-<img src="https://skillicons.dev/icons?i=aws,terraform,docker,kubernetes,linux&perline=15" height="48" alt="Cloud and infrastructure" />
-
-**CI/CD and automation**
-
-<img src="https://skillicons.dev/icons?i=githubactions,git,github,bash&perline=15" height="48" alt="CI/CD and automation" />
-
-**Observability**
-
-<img src="https://skillicons.dev/icons?i=prometheus,grafana&perline=15" height="48" alt="Observability" />
-
-Learning next, planned for PulseTrace:
-
-<p>
-  <img src="https://img.shields.io/badge/Loki-18181B?style=for-the-badge&logo=grafana&logoColor=F46800" height="32" alt="Loki" />
-  <img src="https://img.shields.io/badge/OpenTelemetry-18181B?style=for-the-badge&logo=opentelemetry&logoColor=425CC7" height="32" alt="OpenTelemetry" />
-  <img src="https://img.shields.io/badge/Jaeger-18181B?style=for-the-badge&logo=jaeger&logoColor=60D0E4" height="32" alt="Jaeger" />
-  <img src="https://img.shields.io/badge/Fluent%20Bit-18181B?style=for-the-badge&logo=fluentbit&logoColor=49BDA5" height="32" alt="Fluent Bit" />
-  <img src="https://img.shields.io/badge/Alertmanager-18181B?style=for-the-badge&logo=prometheus&logoColor=E6522C" height="32" alt="Alertmanager" />
-</p>
-
-**Backend**
-
-<img src="https://skillicons.dev/icons?i=python,javascript,java,nodejs,express,fastapi,flask&perline=15" height="48" alt="Backend" />
-
-**Data stores**
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis&perline=15" height="48" alt="Data stores" />
-
-**AI and data**
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,pandas,numpy&perline=15" height="48" alt="AI and data" />
-
-<br/>
-
-## GitHub activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=aliaagamall&background=EEF0FF&border=1B1740&ring=FF6B8B&fire=FF6B8B&currStreakNum=1B1740&currStreakLabel=1B1740&sideNums=1B1740&sideLabels=4A4670&dates=4A4670&hide_border=false&border_radius=12" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/aliaagamall?label=Followers&style=flat-square&color=A58BFF&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/aliaagamall?label=Stars&style=flat-square&color=FF6B8B&logo=github" alt="Stars" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/aliaagamall&label=Public%20Repos&query=$.public_repos&style=flat-square&color=A58BFF&logo=github" alt="Public repositories" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aliaagamall/aliaagamall/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/aliaagamall/aliaagamall/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake" />
-  </picture>
-</p>
-
-<br/>
-
-## Now
-
-I am adding observability to PulseTrace (logs, traces, alerting), building AWS projects from the Packt course, and studying SRE and DevSecOps. I am also preparing for the AWS Solutions Architect certification.
-
-<br/>
-
-## Background
-
-**Education**
-
-- **B.Sc. in Computer Science**, Zagazig University, Faculty of Computers and Informatics (2022 to 2026). Graduated with honors, GPA 3.7/4.0
-- **Cloud Services Management and Operation**, National Telecommunication Institute (NTI), Jun to Aug 2026. Technical and soft-skills training, final score 95%
-- **Data Science Track**, Digital Egypt Pioneers Initiative (DEPI), Oct 2024 to Mar 2025
-- **Machine Learning Training**, Information Technology Institute (ITI), Sep 2024
-
-**Achievements and activities**
-
-- [**Huawei ICT Competition 2025-2026, Cloud Track**](https://drive.google.com/file/d/1LJmSHjE_N4sUQ6BZV01MMa9bolD8EKrP/view?usp=drivesdk): represented Egypt in the Regional Phase after the national selection process
-- [**Top 10 Finalist, DevFest Mansoura Hackathon**](https://drive.google.com/file/d/1qqIlc4yHGBIejg0-iQGVsKmuDpAbaDjU/view?usp=drivesdk) (Dec 2024), team CS Pioneers
-- **GDG Lead:** guided students and supported their learning in technical topics
-
-<details>
-<summary><b>Certifications</b></summary>
-
+<summary><b>📜 All certifications</b></summary>
 <br/>
 
 **Cloud and DevOps**
@@ -200,6 +122,10 @@ I am adding observability to PulseTrace (logs, traces, alerting), building AWS p
 - [DevOps Foundation (Linux & Systems), Coursera](https://coursera.org/share/16bad8f6f939d85992485775d4246533)
 - [Source Control & CI/CD, Coursera](https://coursera.org/share/f2597b7dcbbcf8f062acb996d32ab8e1)
 
+- [Introduction to FastAPI and Backend Development, Coursera](https://coursera.org/share/78d41456bce445dc4db7693b7944319d)
+- [DevSecOps Foundations and Application Security, Coursera](https://www.coursera.org/account/accomplishments/verify/UMSGIGITO624)
+- [Site Reliability Engineering (SRE) Principles, Coursera](https://www.coursera.org/account/accomplishments/verify/F2BJZ49C6CR7)
+
 **Systems and networking**
 
 - [Red Hat System Administration I](https://drive.google.com/file/d/1LQLIjeOUEUwuvqglQKFzJnkOWLqm8SZ3/view?usp=drivesdk)
@@ -211,6 +137,7 @@ I am adding observability to PulseTrace (logs, traces, alerting), building AWS p
 
 **Data science and AI**
 
+- [Agentic AI, DeepLearning.AI](https://www.coursera.org/account/accomplishments/verify/8KU0KZH1NGF8)
 - [DEPI, Data Science Track](https://drive.google.com/file/d/1FNJDYvnHhJQk577s3W3DJq4117pXEIOY/view?usp=drivesdk)
 - [ITI, Machine Learning Program](https://drive.google.com/file/d/1n-po1YQficueXwVpGRutes2pXrQ__77H/view?usp=drivesdk)
 - [Supervised Machine Learning, Coursera](https://www.coursera.org/account/accomplishments/verify/ZBUD7RA2M8LD)
@@ -221,18 +148,14 @@ I am adding observability to PulseTrace (logs, traces, alerting), building AWS p
 - [Data Cleaning, Kaggle](https://www.kaggle.com/learn/certification/aliaagamal/data-cleaning)
 - [TinyML, edX](https://courses.edx.org/certificates/2cabe3fb40104fe2a5521c1c729284ed)
 
+
 </details>
 
-<br/>
-
 <p align="center">
-  <i>From application code to cloud infrastructure: building reliable systems, one layer at a time.</i>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aliaagamall/aliaagamall/output/github-contribution-grid-snake-dark.svg" />
+<img src="https://raw.githubusercontent.com/aliaagamall/aliaagamall/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake" />
+</picture>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B8B,100:A58BFF&height=120&section=footer" width="100%" alt="footer" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=aliaagamall&label=Profile%20Views&color=A58BFF&style=flat-square" alt="Profile views" />
-</p>
+<p align="center"><i>Got an idea, a role, or just want to talk systems? My inbox is open.</i></p>
