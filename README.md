@@ -129,11 +129,11 @@ Observable Node.js microservices. [Code](LINK_PULSE)
 ## 🎓 Background
 
 - **B.Sc. in Computer Science**, Zagazig University (2022–2026), GPA `3.7/4.0`, honors
-- **Cloud Services Management and Operation**, NTI (Jun–Sep 2026), score `95%`
-- **AI & Data Science Track**, DEPI (Nov 2024 – Apr 2025)
-- **Machine Learning Program**, ITI (Sep 2024)
-- **Huawei ICT Competition 2025–2026**, Cloud Track: represented Egypt in the Regional Phase
-- **Top 10 Finalist**, DevFest Mansoura Hackathon (Dec 2024)
+- **[Cloud Services Management and Operation](https://drive.google.com/file/d/1EH9XcdGXE-LQNCLYcCj3heAimKoUxGpX/view?usp=drivesdk)**, NTI (Jun–Sep 2026), score `95%`
+- **[AI & Data Science Track](https://drive.google.com/file/d/1FNJDYvnHhJQk577s3W3DJq4117pXEIOY/view?usp=drivesdk)**, DEPI (Nov 2024 – Apr 2025)
+- **[Machine Learning Program](https://drive.google.com/file/d/1n-po1YQficueXwVpGRutes2pXrQ__77H/view?usp=drivesdk)**, ITI (Sep 2024)
+- **[Huawei ICT Competition 2025–2026](https://drive.google.com/file/d/1LJmSHjE_N4sUQ6BZV01MMa9bolD8EKrP/view?usp=drivesdk)**, Cloud Track: represented Egypt in the Regional Phase
+- **[Top 10 Finalist](https://drive.google.com/file/d/1qqIlc4yHGBIejg0-iQGVsKmuDpAbaDjU/view?usp=drivesdk)**, DevFest Mansoura Hackathon (Dec 2024)
 - **GDG Lead**: helped students learn technical topics
 
 <details>
@@ -142,43 +142,43 @@ Observable Node.js microservices. [Code](LINK_PULSE)
 
 #### ☁️ Cloud and DevOps
 
-- Cloud Services Management and Operation, NTI
-- AWS Academy Graduate, Cloud Foundations
-- Deploying on Amazon EKS, AWS Skill Builder Lab
-- DevOps Pro: Linux, Docker, Kubernetes, CI/CD & IaC, Specialization, Coursera
-- Observability Engineering: Metrics, Logs, and Traces, Coursera
-- Infrastructure Automation (IaC) Hands-On Labs, KodeKloud
-- Mastering Docker Containers, Coursera
-- Mastering Docker & Containers Hands-On Labs, KodeKloud
-- Kubernetes Orchestration, Coursera
-- Kubernetes Hands-On Labs, KodeKloud
-- DevOps Foundation (Linux & Systems), Coursera
-- Source Control & CI/CD, Coursera
-- Introduction to FastAPI and Backend Development, Coursera
-- DevSecOps Foundations and Application Security, Coursera
-- Site Reliability Engineering (SRE) Principles, Coursera
+- [Cloud Services Management and Operation, NTI](https://drive.google.com/file/d/1EH9XcdGXE-LQNCLYcCj3heAimKoUxGpX/view?usp=drivesdk)
+- [AWS Academy Graduate, Cloud Foundations](https://www.credly.com/go/94eTPSa4)
+- [Deploying on Amazon EKS, AWS Skill Builder Lab](https://drive.google.com/file/d/1-5BEwOM7shCZTnvaDcz3xPcH4CcQCNCM/view?usp=sharing)
+- [DevOps Pro: Linux, Docker, Kubernetes, CI/CD & IaC, Specialization, Coursera](https://www.coursera.org/account/accomplishments/specialization/U15SV2S44G8C)
+- [Observability Engineering: Metrics, Logs, and Traces, Coursera](https://coursera.org/share/9d45a6219d52560a53bf85a54254c5a1)
+- [Infrastructure Automation (IaC) Hands-On Labs, KodeKloud](https://learn.kodekloud.com/learn/certificate/7a2c7267-d016-4868-b779-d04087f05226)
+- [Mastering Docker Containers, Coursera](https://www.coursera.org/account/accomplishments/verify/9YDQ0I9T4PN7)
+- [Mastering Docker & Containers Hands-On Labs, KodeKloud](https://learn.kodekloud.com/learn/certificate/c57a6f05-885d-4b0c-a563-057c6dc57b09)
+- [Kubernetes Orchestration, Coursera](https://www.coursera.org/account/accomplishments/verify/Y8CHTP0VWNVW)
+- [Kubernetes Hands-On Labs, KodeKloud](https://learn.kodekloud.com/learn/certificate/e9f33d76-da15-489e-9a51-38c079a2116f)
+- [DevOps Foundation (Linux & Systems), Coursera](https://coursera.org/share/16bad8f6f939d85992485775d4246533)
+- [Source Control & CI/CD, Coursera](https://coursera.org/share/f2597b7dcbbcf8f062acb996d32ab8e1)
+- [Introduction to FastAPI and Backend Development, Coursera](https://coursera.org/share/78d41456bce445dc4db7693b7944319d)
+- [DevSecOps Foundations and Application Security, Coursera](https://coursera.org/share/0c767206a4cbf08bc6b1e5fce6ee8edf)
+- [Site Reliability Engineering (SRE) Principles, Coursera](https://www.coursera.org/account/accomplishments/verify/F2BJZ49C6CR7)
 
 #### 🐧 Systems and networking
 
-- Red Hat System Administration I
-- Ubuntu Linux Essentials
-- Computer Network Fundamentals
-- Implementation of Computer Network Fundamentals
-- Introduction to Network Security
-- IT Fundamentals and Hardware Essentials, Coursera
+- [Red Hat System Administration I](https://drive.google.com/file/d/1LQLIjeOUEUwuvqglQKFzJnkOWLqm8SZ3/view?usp=drivesdk)
+- [Ubuntu Linux Essentials](https://drive.google.com/file/d/16m7UFjil0QtMJu6OfxPsKeEyujaxAL_s/view?usp=drivesdk)
+- [Computer Network Fundamentals](https://drive.google.com/file/d/1ugMF0f5ddFbatB7l1Sl8qzhzrm-J3-Q4/view?usp=drivesdk)
+- [Implementation of Computer Network Fundamentals](https://drive.google.com/file/d/1XNoBXz5SVcBOL7UvuwZPuX0zjab78BG0/view?usp=drivesdk)
+- [Introduction to Network Security](https://drive.google.com/file/d/1V-ngVs3Weo_3mWQIQXkN8NKkxqaq-yf8/view?usp=drivesdk)
+- [IT Fundamentals and Hardware Essentials, Coursera](https://www.coursera.org/account/accomplishments/verify/EVXJ2U6VGGKC)
 
 #### 🤖 Data science and AI
 
-- Agentic AI, DeepLearning.AI
-- DEPI, Data Science Track
-- ITI, Machine Learning Program
-- Supervised Machine Learning, Coursera
-- Advanced Learning Algorithms, Coursera
-- 5-Day Gen AI Intensive, Kaggle
-- Intro to Deep Learning, Kaggle
-- Computer Vision, Kaggle
-- Data Cleaning, Kaggle
-- TinyML, edX
+- [Agentic AI, DeepLearning.AI](https://coursera.org/share/bab38a7e1a54b5c1346fa45c1ea61ec7)
+- [DEPI, Data Science Track](https://drive.google.com/file/d/1FNJDYvnHhJQk577s3W3DJq4117pXEIOY/view?usp=drivesdk)
+- [ITI, Machine Learning Program](https://drive.google.com/file/d/1n-po1YQficueXwVpGRutes2pXrQ__77H/view?usp=drivesdk)
+- [Supervised Machine Learning, Coursera](https://www.coursera.org/account/accomplishments/verify/ZBUD7RA2M8LD)
+- [Advanced Learning Algorithms, Coursera](https://www.coursera.org/account/accomplishments/verify/NUBXL57XRBGN)
+- [5-Day Gen AI Intensive, Kaggle](https://www.kaggle.com/certification/badges/aliaagamal/96)
+- [Intro to Deep Learning, Kaggle](https://www.kaggle.com/learn/certification/aliaagamal/intro-to-deep-learning)
+- [Computer Vision, Kaggle](https://www.kaggle.com/learn/certification/aliaagamal/computer-vision)
+- [Data Cleaning, Kaggle](https://www.kaggle.com/learn/certification/aliaagamal/data-cleaning)
+- [TinyML, edX](https://courses.edx.org/certificates/2cabe3fb40104fe2a5521c1c729284ed)
 
 </details>
 
